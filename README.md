@@ -49,6 +49,13 @@ TraLev/
   docs/             Architecture, API, security, sample output
 ```
 
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [API](docs/api.md)
+- [Core prompts](docs/prompts.md)
+- [Security notes](docs/security.md)
+
 ## Quick Start
 
 Prerequisites:

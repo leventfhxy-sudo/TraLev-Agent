@@ -54,6 +54,7 @@ TraLev/
 - [Architecture](docs/architecture.md)
 - [API](docs/api.md)
 - [Core prompts](docs/prompts.md)
+- [Vibe coding prompts](docs/vibe-coding-prompts.md)
 - [Security notes](docs/security.md)
 
 ## Quick Start
@@ -67,7 +68,7 @@ Prerequisites:
 Create your local backend environment file:
 
 ```powershell
-Copy-Item .env.example backend\.env
+Copy-Item backend\.env.example backend\.env
 ```
 
 Edit `backend/.env` and set:

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tralev-mcp"
+version = "0.1.0"
+description = "Local MCP server exposing Tralev travel planning tools."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "mcp>=1.2.0",
+  "tralev",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,5 +1,6 @@
 # TraLev
 
+![CI](https://github.com/leventfhxy-sudo/TraLev-Agent/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 TraLev is a local-first AI travel planning agent. It turns a natural-language
